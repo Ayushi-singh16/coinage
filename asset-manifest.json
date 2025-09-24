@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/coinage/static/css/main.05d18a4b.css",
+    "main.js": "/coinage/static/js/main.2ea0c6cb.js",
+    "static/js/453.daad9db4.chunk.js": "/coinage/static/js/453.daad9db4.chunk.js",
+    "index.html": "/coinage/index.html",
+    "main.05d18a4b.css.map": "/coinage/static/css/main.05d18a4b.css.map",
+    "main.2ea0c6cb.js.map": "/coinage/static/js/main.2ea0c6cb.js.map",
+    "453.daad9db4.chunk.js.map": "/coinage/static/js/453.daad9db4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.05d18a4b.css",
+    "static/js/main.2ea0c6cb.js"
+  ]
+}
